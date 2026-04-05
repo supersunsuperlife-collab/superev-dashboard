@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(source ~/.zshrc)",
+      "Read(//Users/supersun/**)",
+      "Read(//usr/local/bin/**)",
+      "Read(//opt/homebrew/bin/**)",
+      "Bash(mdfind -name node)",
+      "Bash(grep -E '/bin/node$')",
+      "Bash(export PATH=\"/Users/supersun/Library/Application Support/HeroClaw/runtime/node/bin:$PATH\")",
+      "Bash(npx --yes create-vite@latest . --template react)",
+      "Read(//private/tmp/**)",
+      "Bash(npx --yes create-vite@latest superev-dashboard --template react)",
+      "Bash(npm install:*)",
+      "Bash(npx vite:*)",
+      "Bash(pip3 install:*)"
+    ]
+  }
+}
